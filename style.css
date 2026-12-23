@@ -1,0 +1,80 @@
+/* Password Vault teaching demo. AGPL-3.0-or-later */
+:root { --navy:#082339; --teal:#087068; --muted:#52677b; --faint:#dae5e9; }
+[data-testid="stAppViewContainer"], [data-testid="stApp"] {background:#f4f8fa;color:#0a2538}
+[data-testid="stHeader"]{background:transparent}
+[data-testid="stMainBlockContainer"] {max-width:1110px; padding:3.6rem 1.8rem 2.2rem}
+.st-key-hero {background:linear-gradient(110deg,#113745,#071927 72%);color:white;overflow:hidden;border-radius:1.4rem;padding:0 2.8rem;isolation:isolate}
+.st-key-hero [data-testid="stImage"] img{mask-image:linear-gradient(90deg,transparent 0%,black 13%,black 88%,transparent 100%);max-height:304px;object-fit:contain}
+.intro {padding-top:1.75rem}
+.eyebrow {font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:#87e6cf}
+.intro h1 {margin:0!important;color:#fff!important;font-size:clamp(2.2rem,4vw,3.3rem)!important;letter-spacing:-1.8px;line-height:1.07!important;padding:.6rem 0 .8rem!important}
+.intro p {color:#d3e5ea!important;max-width:510px;line-height:1.48;font-size:1.02rem;margin:0}
+.st-key-hero_actions{padding:.5rem 0 1.85rem}
+[data-testid="stBaseButton-secondary"],[data-testid="stBaseButton-primary"]{border-radius:10px;min-height:42px}
+button[data-testid*="Button-"] p{font-size:.92rem; font-weight:600}
+button[data-testid*="Button-"]:not(:disabled):focus-visible{outline:3px solid #229789;outline-offset:2px}
+button[data-testid="stBaseButton-primary"]{background:#087068;color:white;border:1px solid #087068}
+button[data-testid="stBaseButton-primary"]:hover{background:#075950;color:white;border-color:#075950}
+button[data-testid="stBaseButton-secondary"]{color:var(--navy);background:#fff;border:1px solid #d0dce1}
+button[data-testid="stBaseButton-secondary"]:hover{border-color:#087068;color:#035e58;background:#f1fbf9}
+button[data-testid="stBaseButton-tertiary"]{color:#496475}
+button[data-testid="stBaseButton-tertiary"]:hover{color:#96333a}
+.st-key-hero button[data-testid="stBaseButton-primary"]{background:#8be6cf;color:#062d30;border-color:#8be6cf}
+.st-key-hero button[data-testid="stBaseButton-primary"]:hover{background:#acffea;color:#062d30;border-color:#acffea}
+.st-key-hero button[data-testid="stBaseButton-secondary"]{background:transparent;border-color:#567481;color:#f5fcff}
+.st-key-hero button[data-testid="stBaseButton-secondary"]:hover{background:#1e4052;color:#fff}
+[role="tablist"]{gap:1.85rem;background:transparent}
+[role="tab"]{padding:.7rem 0;height:auto;background:transparent;color:var(--muted)!important}
+[role="tab"] p {font-size:1rem;font-weight:600}
+[role="tab"][aria-selected="true"]{color:var(--teal)!important}
+[role="tab"] .react-aria-SelectionIndicator{background-color:var(--teal)!important}
+[role="tablist"] {border-color:var(--faint)!important}
+[role="tabpanel"]{padding-top:1.35rem}
+[role="tabpanel"] [data-testid="stHeading"] h3{color:var(--navy)}
+[data-testid="stCaptionContainer"] p{color:var(--muted)!important}
+.count {font-weight:650;font-size:1.3rem;letter-spacing:-.45px;color:var(--navy)}
+[class*="st-key-entry_"],.st-key-locked,.report{background:white;border:1px solid var(--faint);border-radius:15px;padding:1rem 1.3rem}
+.record strong{font-size:1.08rem;display:block;color:var(--navy)}
+.record span{font-size:.9rem;display:block;color:var(--muted);margin-top:.12rem}
+.masked{color:#50697a;letter-spacing:.16em}
+.secret {font:600 .98rem/1.4 monospace;color:#00645a;background:#e3f5f1;overflow-wrap:anywhere}
+.st-key-footer{border-top:1px solid var(--faint);padding-top:1.1rem;margin-top:.4rem}
+.credits{font-size:.84rem;color:var(--muted);line-height:1.55}
+.credits a{color:var(--teal)}
+.summary{font-size:1.65rem;letter-spacing:-.8px;font-weight:700}
+.muted,.result p{color:var(--muted);font-size:.95rem;margin:.12rem 0 0}
+.result{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.87rem 0;border-bottom:1px solid var(--faint)}
+.result:first-child{padding-top:.15rem}
+.result:last-child{border:0;padding-bottom:.15rem}
+.passed,.failed{font-size:.9rem;font-weight:650}
+.passed,.notice{color:#00675c}.failed{color:#a42a32}.notice{font-size:.92rem}
+@media(max-width:850px){
+ [data-testid="stMainBlockContainer"]{padding:3.1rem 1.1rem 1.7rem}
+ .st-key-hero{padding:0 1.4rem}
+ .intro p {font-size:.96rem}
+ [role="tablist"]{gap:1.25rem}
+}
+@media(max-width:680px){
+ .st-key-hero [data-testid="stColumn"]:last-child{display:none}
+ .st-key-hero [data-testid="stColumn"]:first-child{width:100%;flex:1 1 100%!important}
+ .st-key-hero {padding:0 1.1rem;border-radius:16px}
+ .intro h1{font-size:2.15rem!important}
+ .intro{padding-top:1.35rem}
+ .st-key-hero_actions{padding:.2rem 0 1.35rem;column-gap:.55rem}
+ [role="tablist"]{gap:.82rem}
+ [role="tab"] p{font-size:.84rem}
+ .count{font-size:1.11rem}
+ .st-key-account_tools{row-gap:.5rem;column-gap:.6rem}
+ .st-key-account_tools > [data-testid="stElementContainer"]:first-child {flex-basis:100%!important;width:100%}
+ [class*="st-key-entry_"]{padding:.9rem 1rem}
+ [class*="st-key-entry_"] [data-testid="stHorizontalBlock"]{justify-content:flex-start}
+ [data-testid="stBaseButton-primary"], [data-testid="stBaseButton-secondary"]{padding:.4rem .72rem}
+ button[data-testid*="Button-"] p{font-size:.86rem}
+}
+
+[role="tab"] p{color:inherit!important}
+[role="tab"]:hover{color:#00655f!important}
+.st-key-hero [data-testid="stImage"] img{mask-image:radial-gradient(ellipse at 50% 50%,black 61%,transparent 75%)}
+[data-testid="stHeader"]{background:#f4f8faee;color:var(--navy)}
+@media(max-width:420px){[data-testid="stMainBlockContainer"]{padding-left:.77rem;padding-right:.77rem}[role="tablist"]{gap:.7rem}.st-key-hero_actions{gap:.42rem}.st-key-hero button{padding:.45rem .52rem}.intro h1{letter-spacing:-1.1px}}
+[data-testid="stMainBlockContainer"]{padding-top:4.4rem}
